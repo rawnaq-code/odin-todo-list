@@ -1,0 +1,389 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: #f6f7f3;
+    color: #26352e;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+#content {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    grid-template-rows: 90px 1fr;
+}
+
+.header {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 55px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e8ebe5;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    color: #294b3b;
+}
+
+.tagline {
+    font-size: 13px;
+    color: #89938b;
+}
+
+.sidebar {
+    background-color: #294b3b;
+    color: #ffffff;
+    padding: 35px 24px;
+}
+
+.sidebar-heading {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #a6b9ab;
+    margin-bottom: 38px;
+}
+
+.projects-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 18px;
+}
+
+.projects-heading h3 {
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.add-project-button {
+    border: none;
+    background: transparent;
+    color: #ffffff;
+    font-size: 23px;
+    padding: 2px 8px;
+}
+
+.project-list {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.project-button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 12px 13px;
+    border: none;
+    border-radius: 6px;
+    background: transparent;
+    color: #d0dbd2;
+    text-align: left;
+    font-size: 14px;
+}
+
+.project-button:hover {
+    background-color: #355a47;
+}
+
+.project-button.active {
+    background-color: #416650;
+    color: #ffffff;
+}
+
+.project-count {
+    font-size: 12px;
+    color: #b0c2b4;
+}
+
+.main-content {
+    padding: 55px 75px;
+    max-width: 1100px;
+    width: 100%;
+}
+
+.main-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 35px;
+}
+
+.eyebrow {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #9ba59d;
+    margin-bottom: 10px;
+}
+
+.project-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 600;
+    color: #294b3b;
+    margin-bottom: 8px;
+}
+
+.task-summary {
+    font-size: 13px;
+    color: #929b94;
+}
+
+.primary-button {
+    border: none;
+    border-radius: 6px;
+    background-color: #416b50;
+    color: #ffffff;
+    padding: 12px 19px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.primary-button:hover {
+    background-color: #34573f;
+}
+
+.todo-list {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.todo-card {
+    background-color: #ffffff;
+    border: 1px solid #e9ece6;
+    border-radius: 8px;
+    padding: 19px 22px;
+}
+
+.todo-top,
+.todo-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.todo-left {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.todo-left input {
+    width: 16px;
+    height: 16px;
+    accent-color: #416b50;
+    cursor: pointer;
+}
+
+.todo-title {
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.completed .todo-title {
+    text-decoration: line-through;
+    color: #a0a9a1;
+}
+
+.todo-bottom {
+    margin-top: 15px;
+    padding-left: 29px;
+}
+
+.todo-date {
+    font-size: 12px;
+    color: #9ba49c;
+}
+
+.priority {
+    font-size: 11px;
+    text-transform: capitalize;
+    padding: 5px 10px;
+    border-radius: 20px;
+}
+
+.priority.low {
+    background-color: #edf4ee;
+    color: #547c5d;
+}
+
+.priority.medium {
+    background-color: #f8f1df;
+    color: #a18136;
+}
+
+.priority.high {
+    background-color: #f8e9e6;
+    color: #b85c4f;
+}
+
+.text-button {
+    border: none;
+    background: transparent;
+    color: #52745b;
+    font-size: 12px;
+}
+
+.text-button:hover {
+    text-decoration: underline;
+}
+
+.todo-details {
+    border-top: 1px solid #edf0eb;
+    margin-top: 18px;
+    padding-top: 17px;
+}
+
+.todo-details p {
+    font-size: 13px;
+    line-height: 1.7;
+    color: #707d73;
+    margin-bottom: 10px;
+}
+
+.todo-notes {
+    color: #9ba49c;
+}
+
+.todo-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 17px;
+}
+
+.secondary-button,
+.delete-button {
+    padding: 8px 13px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.secondary-button {
+    background-color: #eef2ed;
+    border: 1px solid #e0e7df;
+    color: #42634c;
+}
+
+.delete-button {
+    background-color: #fff1ef;
+    border: 1px solid #f3dcd7;
+    color: #b65e51;
+}
+
+.todo-form {
+    background-color: #ffffff;
+    border: 1px solid #e5eae3;
+    border-radius: 8px;
+    padding: 23px;
+    margin-bottom: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #526257;
+}
+
+.form-field input,
+.form-field textarea,
+.form-field select,
+.project-form input {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid #e1e7df;
+    border-radius: 5px;
+    background-color: #fcfdfb;
+    color: #34443a;
+    outline: none;
+    font-size: 13px;
+}
+
+.form-field input:focus,
+.form-field textarea:focus,
+.form-field select:focus,
+.project-form input:focus {
+    border-color: #78977d;
+}
+
+.form-field textarea {
+    resize: vertical;
+    min-height: 75px;
+}
+
+.form-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.project-form {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.project-form input {
+    background-color: #355a47;
+    border-color: #53735e;
+    color: #ffffff;
+}
+
+.project-form input::placeholder {
+    color: #b7c8bb;
+}
+
+.project-form .secondary-button {
+    background-color: transparent;
+    color: #d0dbd2;
+    border-color: #66816e;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 65px 20px;
+    background-color: #ffffff;
+    border: 1px dashed #dce4da;
+    border-radius: 8px;
+}
+
+.empty-state h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    color: #45614c;
+    margin-bottom: 10px;
+}
+
+.empty-state p {
+    font-size: 13px;
+    color: #98a199;
+}
